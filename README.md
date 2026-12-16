@@ -104,27 +104,22 @@ A Java-based academic project demonstrating object-oriented programming concepts
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=isuru-theekshana&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isuru-theekshana&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=isuru-theekshana&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isuru-theekshana&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
----
-
-## 🔥 Contribution Streak
+## 🔥 Contribution Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=isuru-theekshana&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
----
-
-## 📈 Contribution Graph
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isuru-theekshana&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=isuru-theekshana&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
 ---
