@@ -36,17 +36,26 @@
 
 ---
 
-## 📂 Academic Projects
 
-**1. Medical Appointment Scheduling System**
+## 🚀 Featured Projects
 
-- Group academic software development project.
-- Focus: Appointment and scheduling management.
+### 🏥 [DocTime – Medical Appointment Scheduling System](https://github.com/isuru-theekshana/DocTime)
 
-**2. House Management System**
+A group-based academic software development project designed to manage medical appointments and scheduling.
 
-- Java OOP academic project.
-- Focus: Classes, Objects, Constructors and Composition.
+- Developed as part of a university group project.
+- Focused on appointment and schedule management.
+- Practiced object-oriented programming and collaborative development.
+
+**Repository:** [View Project](https://github.com/isuru-theekshana/DocTime)
+
+### 🏠 House Management System
+
+A Java-based academic project demonstrating object-oriented programming concepts.
+
+- Implemented classes and objects.
+- Applied constructors and encapsulation.
+- Used composition to establish relationships between objects.
 
 ---
 
