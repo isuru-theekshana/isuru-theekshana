@@ -64,6 +64,24 @@
 ---
 
 
+## 🎓 Education
+
+**Sri Lanka Institute of Information Technology (SLIIT)**
+
+- Degree: BSc (Hons) in Computer Science
+- Level: Undergraduate
+- Focus: Computer Science and Software Development
+
+
+## 🏆 Certifications
+
+- AI Literacy for All Programme – Sri Lanka
+- AI Fundamentals – LMS Singapore
+
+
+---
+
+
 ## 🚀 Featured Projects
 
 ### 🏥 [DocTime – Medical Appointment Scheduling System](https://github.com/isuru-theekshana/DocTime)
