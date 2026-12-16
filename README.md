@@ -25,14 +25,41 @@
 
 ---
 
-## 🛠️ Skills & Technologies
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/OOP-6C3483?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js" height="45" />
 </p>
+
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" height="45" />
+</p>
+
+### ⚙️ Frameworks & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,mysql" height="45" />
+</p>
+
+### 🧠 Core Concepts
+<p>
+  <img src="https://img.shields.io/badge/Object--Oriented_Programming-6C3483?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Problem_Solving-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Database_Management-4479A1?style=for-the-badge" />
+</p>
+
+### 🔧 Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,idea" height="45" />
+</p>
+
+### 📊 Scientific Computing
+<p>
+  <img src="https://img.shields.io/badge/MATLAB%20%2F%20Octave-0076A8?style=for-the-badge" />
+</p>
+
 
 ---
 
