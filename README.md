@@ -82,25 +82,18 @@
 ---
 
 
-## 🚀 Featured Projects
+## 🚀 Featured Project
 
 ### 🏥 [DocTime – Medical Appointment Scheduling System](https://github.com/isuru-theekshana/DocTime)
 
-A group-based academic software development project designed to manage medical appointments and scheduling.
+A Java Spring Boot web application developed as part of the SLIIT Year 1 Semester 2 OOP group project.
 
-- Developed as part of a university group project.
-- Focused on appointment and schedule management.
-- Practiced object-oriented programming and collaborative development.
+- Contributed to appointment booking and scheduling functionality.
+- Implemented appointment CRUD operations.
+- Used Java PriorityQueue and Bubble Sort for appointment ordering.
+- Worked with Spring Boot, Spring MVC, Thymeleaf, and Maven.
 
-**Repository:** [View Project](https://github.com/isuru-theekshana/DocTime)
-
-### 🏠 House Management System
-
-A Java-based academic project demonstrating object-oriented programming concepts.
-
-- Implemented classes and objects.
-- Applied constructors and encapsulation.
-- Used composition to establish relationships between objects.
+**[View Project →](https://github.com/isuru-theekshana/DocTime)**
 
 ---
 
